@@ -13,7 +13,14 @@ Aplicación móvil en React Native / Expo que consulta el índice de radiación 
 ## Vista previa de la aplicación
 
 <div align="center">
-  <img src="assets/UV.ui.gif" alt="Demo animada de la app" width="200" />
+  <table>
+    <tr>
+      <td align="center">
+        <img src="assets/UV.ui.gif" alt="Demo animada de la app" width="150" /><br/>
+        <sub><em>Demo · animación en tiempo real</em></sub>
+      </td>
+    </tr>
+  </table>
 </div>
 
 <br/>
