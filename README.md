@@ -16,7 +16,7 @@ Aplicación móvil en React Native / Expo que consulta el índice de radiación 
   <table>
     <tr>
       <td align="center">
-        <img src="assets/UV.ui.gif" alt="Demo animada de la app" width="150" /><br/>
+        <img src="assets/UV.ui.gif" alt="Demo animada de la app" width="300" /><br/>
         <sub><em>Demo · animación en tiempo real</em></sub>
       </td>
     </tr>
@@ -29,11 +29,11 @@ Aplicación móvil en React Native / Expo que consulta el índice de radiación 
   <table>
     <tr>
       <td align="center">
-        <img src="assets/uv-black.jpeg" alt="Tema oscuro — UV Extremo" width="256" /><br/>
+        <img src="assets/uv-black.jpeg" alt="Tema oscuro — UV Extremo" width="302" /><br/>
         <sub><em>Tema oscuro · UV Extremo</em></sub>
       </td>
       <td align="center">
-        <img src="assets/uv-white.jpeg" alt="Tema claro — UV Moderado" width="254" /><br/>
+        <img src="assets/uv-white.jpeg" alt="Tema claro — UV Moderado" width="300" /><br/>
         <sub><em>Tema claro · UV Moderado</em></sub>
       </td>
     </tr>
